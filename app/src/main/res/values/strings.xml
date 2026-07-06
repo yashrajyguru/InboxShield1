@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">InboxShield1</string>
+    <string name="service_running">InboxShield1 is active</string>
+    
+    <string name="alert_title">Potential Scam Detected!</string>
+    <string name="alert_message">This message seems to vary a known scam pattern.</string>
+    <string name="alert_sender">Sender: %1$s</string>
+    <string name="alert_body">"%1$s"</string>
+    
+    <string name="action_delete">Delete</string>
+    <string name="action_block">Block</string>
+    <string name="action_report">Report</string>
+    <string name="action_ignore">Ignore</string>
+    
+    <string name="dashboard_title">Dashboard</string>
+    <string name="stats_scanned">Messages Scanned</string>
+    <string name="stats_threats">Threats Blocked</string>
+    <string name="stats_secure">Secure</string>
+    
+    <string name="scan_safe">SAFE</string>
+    <string name="scan_threat">THREAT</string>
+</resources>

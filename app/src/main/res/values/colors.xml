@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FF9800</color> <!-- Orange Accent -->
+    <color name="purple_500">#2E7D32</color> <!-- Branding Forest Green -->
+    <color name="purple_700">#1B5E20</color>
+    <color name="teal_200">#F57C00</color>
+    <color name="teal_700">#E65100</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    
+    <color name="safe_green">#2E7D32</color> <!-- Forest Green from Logo -->
+    <color name="alert_red">#D32F2F</color>   <!-- Crimson Red from Logo -->
+    <color name="alert_red_translucent">#1AD32F2F</color>
+    <color name="safe_green_translucent">#1A2E7D32</color>
+    <color name="bg_dark">#F0F8FF</color>     <!-- Soft Sky Blue -->
+    <color name="surface_dark">#FFFFFF</color> <!-- White Card Surface -->
+    <color name="surface_stroke">#CFD8DC</color> <!-- Soft Border Stroke -->
+    <color name="text_primary">#1F2937</color> <!-- Dark Charcoal Text -->
+    <color name="text_secondary">#6B7280</color> <!-- Muted Grey Text -->
+</resources>

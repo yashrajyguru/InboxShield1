@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- WIZARD CONTAINER -->
+    <ViewFlipper
+        android:id="@+id/viewFlipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:inAnimation="@android:anim/fade_in"
+        android:outAnimation="@android:anim/fade_out">
+
+        <!-- STEP 0: WELCOME SCREEN (Existing Home) -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="32dp">
+            
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:src="@drawable/ic_logo"
+                android:padding="0dp"
+                android:background="@drawable/bg_logo_container"
+                android:clipToOutline="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="InboxShield1"
+                android:textColor="@color/text_primary"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:layout_below="@id/logo"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Secure your inbox with offline AI."
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp"
+                android:layout_below="@id/logo"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="70dp"/>
+
+            <Button
+                android:id="@+id/btnGetStarted"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="GET STARTED"
+                android:backgroundTint="@color/purple_500"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="48dp"/>
+        </RelativeLayout>
+
+        <!-- STEP 1: SMS PERMISSION -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="32dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@android:drawable/ic_menu_send"
+                app:tint="@color/teal_200"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 1: SMS Access"
+                android:textColor="@color/text_primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="200dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="We need to READ your incoming messages to detect fraud. \n\nYour data is analyzed LOCALLY on this device and never sent to any server."
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="260dp"/>
+
+            <Button
+                android:id="@+id/btnGrantSms"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ALLOW SMS ACCESS"
+                android:backgroundTint="@color/purple_500"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="48dp"/>
+        </RelativeLayout>
+
+        <!-- STEP 2: OVERLAY PERMISSION -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="32dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@android:drawable/ic_menu_view"
+                app:tint="@color/alert_red"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 2: Instant Alerts"
+                android:textColor="@color/text_primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="200dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To warn you about dangerous links immediately, we need permission to display over other apps."
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="260dp"/>
+
+            <Button
+                android:id="@+id/btnGrantOverlay"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ENABLE OVERLAY"
+                android:backgroundTint="@color/purple_500"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="48dp"/>
+        </RelativeLayout>
+
+        <!-- STEP 3: NOTIFICATION PERMISSION -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="32dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@android:drawable/ic_popup_reminder"
+                app:tint="@color/safe_green"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 3: Notifications"
+                android:textColor="@color/text_primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="200dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="We will send you a secure report when a message is scanned and deemed safe."
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="260dp"/>
+
+            <Button
+                android:id="@+id/btnGrantNotif"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ALLOW NOTIFICATIONS"
+                android:backgroundTint="@color/purple_500"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="48dp"/>
+        </RelativeLayout>
+
+        <!-- STEP 4: OPERATOR IDENTITY -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="32dp">
+
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@android:drawable/ic_menu_myplaces"
+                app:tint="@color/teal_200"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="80dp"/>
+
+            <TextView
+                android:id="@+id/txtStep4Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Step 4: Device Binding"
+                android:textColor="@color/text_primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="180dp"/>
+
+            <TextView
+                android:id="@+id/txtStep4Desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Select country code and enter mobile number to mathematically bind this device hardware to your identity."
+                android:textColor="@color/text_secondary"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="220dp"
+                android:layout_marginBottom="24dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_below="@id/txtStep4Desc"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_glass_card"
+                android:padding="8dp"
+                android:layout_marginTop="20dp">
+                
+                <TextView
+                    android:id="@+id/spinnerCountry"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:minWidth="90dp"
+                    android:text="🇺🇸 +1 ▼"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:background="@drawable/bg_glass_card"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginEnd="8dp"/>
+                    
+                <EditText
+                    android:id="@+id/editSetupPhone"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:hint="Mobile Number"
+                    android:textColorHint="#806B7280"
+                    android:textColor="@color/text_primary"
+                    android:inputType="number"
+                    android:background="@null"
+                    android:paddingStart="12dp"
+                    android:textSize="18sp"/>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnGenerateToken"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="COMPLETE SETUP"
+                android:backgroundTint="@color/purple_500"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_alignParentBottom="true"
+                android:layout_marginBottom="48dp"/>
+        </RelativeLayout>
+
+    </ViewFlipper>
+
+    <TextView
+        android:id="@+id/onboardingWatermark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Powered by ShieldCore Engine v0.1"
+        android:textColor="#201F2937"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="12dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
