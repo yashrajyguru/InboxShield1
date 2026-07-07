@@ -1,0 +1,537 @@
+===========================================================================
+     INBOXSHIELD1 — EDUCATIONAL USE LICENSE (EUL) v3.0
+     WITH FULL INDIAN LEGAL COMPLIANCE
+===========================================================================
+
+Copyright (c) 2026 Yash Rajyguru
+Project:   InboxShield1
+GitHub:    https://github.com/yashrajyguru/InboxShield1
+Engine:    Powered by ShieldCore Engine v0.1
+
+ALL RIGHTS RESERVED EXCEPT AS EXPRESSLY STATED BELOW.
+
+===========================================================================
+PREAMBLE
+===========================================================================
+
+This license governs the use, reproduction, modification, and distribution
+of the InboxShield1 software project ("the Software") created, designed,
+architected, and owned solely and exclusively by Yash Rajyguru
+("the Author"). This license is drafted to promote positive, ethical, and
+educational use of the Software while protecting the Author's intellectual
+property, authorship, moral rights, legal integrity, and confidentiality
+under all applicable national, international, and local laws — including
+but not limited to the laws of the Republic of India.
+
+This license constitutes a legally binding agreement ("Agreement") between
+the Author and any individual, institution, or organization ("the User")
+that downloads, clones, installs, views, uses, or interacts with this
+Software in any manner whatsoever.
+
+By using this Software, the User confirms that they:
+  (a) Have read and fully understood the terms of this Agreement;
+  (b) Are legally competent to enter into a binding contract under the
+      Indian Contract Act, 1872 — meaning they are above 18 years of age,
+      of sound mind, and not disqualified by any applicable law;
+  (c) Voluntarily agree to be fully bound by all terms stated herein.
+
+This Agreement is valid and enforceable as an electronic contract under
+Section 10A of the Information Technology Act, 2000, which recognizes the
+validity of contracts formed through electronic means. The act of
+downloading, cloning, forking, or using this Software constitutes
+acceptance of this Agreement without need for a physical signature.
+
+IF YOU DO NOT AGREE TO THESE TERMS, YOU MUST IMMEDIATELY CEASE ALL
+USE OF THIS SOFTWARE AND DELETE ALL COPIES IN YOUR POSSESSION.
+
+===========================================================================
+SECTION 1 — INTELLECTUAL PROPERTY & COPYRIGHT DECLARATION
+===========================================================================
+
+1.1  This Software is an original creative and technical work authored
+     solely by Yash Rajyguru and is protected as a "computer programme"
+     under Section 2(ffc) of the Indian Copyright Act, 1957.
+
+1.2  All intellectual property rights in this Software — including but
+     not limited to source code, layout files, design assets, security
+     architecture, algorithms, documentation, and branding — are and
+     shall remain the exclusive property of Yash Rajyguru.
+
+1.3  Unauthorized reproduction, distribution, sale, or modification of
+     this Software constitutes copyright infringement under Section 51
+     of the Indian Copyright Act, 1957, and is a criminal offence
+     punishable under:
+       — Section 63  (Offence of infringement of copyright)
+       — Section 63B (Knowing use of infringing copy of computer programme)
+     of the Indian Copyright Act, 1957, attracting imprisonment of up to
+     3 years and a monetary fine.
+
+1.4  The Author's computer source code is further protected under
+     Section 65 of the Information Technology Act, 2000, which
+     criminalizes tampering with, concealing, destroying, or altering
+     computer source code. Violations are punishable with imprisonment
+     up to 3 years and/or a fine up to INR 2,00,000.
+
+===========================================================================
+SECTION 2 — MORAL RIGHTS DECLARATION
+===========================================================================
+
+2.1  Pursuant to Section 57 of the Indian Copyright Act, 1957, the Author
+     asserts and reserves the following perpetual and inalienable moral
+     rights over this Software, which cannot be waived, transferred, or
+     extinguished by any agreement, assignment, or passage of time:
+
+       (a) RIGHT OF PATERNITY: The Author's name — Yash Rajyguru — must
+           be clearly, visibly, and accurately attributed in all copies,
+           distributions, references, academic submissions, presentations,
+           and derivative works of this Software at all times.
+
+       (b) RIGHT OF INTEGRITY: No User may distort, mutilate, modify, or
+           perform any other act in relation to this Software that would
+           be prejudicial to the honour, reputation, or professional
+           standing of the Author.
+
+2.2  Any violation of the Author's moral rights as stated above shall
+     be actionable under Section 57 of the Indian Copyright Act, 1957,
+     in addition to any other remedy available under applicable law.
+
+===========================================================================
+SECTION 3 — RESERVATION OF RIGHTS
+===========================================================================
+
+3.1  All rights not expressly and explicitly granted to the User under
+     this Agreement are unconditionally reserved by the Author.
+
+3.2  No provision of this Agreement shall be interpreted to grant the
+     User any rights or permissions beyond those specifically stated
+     in Section 4 of this Agreement.
+
+3.3  The absence of a specific prohibition in this Agreement shall NOT
+     be construed as permission. If a particular use is not explicitly
+     permitted, it is prohibited by default.
+
+===========================================================================
+SECTION 4 — PERMISSIONS (WHAT YOU ARE ALLOWED TO DO)
+===========================================================================
+
+Subject to strict compliance with all conditions of this Agreement, the
+User is granted a limited, non-exclusive, non-transferable, revocable,
+royalty-free permission to:
+
+4.1  VIEW the source code of this Software for personal learning,
+     research, and reference purposes.
+
+4.2  SHARE this Software with others, provided that:
+       (a) The Author's full name — Yash Rajyguru — is clearly and
+           visibly credited in all shared copies;
+       (b) A direct link to the original GitHub repository is included;
+       (c) This complete license file is included, unmodified, in its
+           entirety;
+       (d) The Software is not shared for any commercial, monetary, or
+           business-related purpose.
+
+4.3  USE this Software for ACADEMIC OR EDUCATIONAL PURPOSES ONLY,
+     strictly defined as:
+       (a) Submitting it as a reference project within a registered and
+           recognized educational institution (school, college, or
+           university);
+       (b) Presenting it in coursework, seminars, exhibitions, academic
+           hackathons, or educational demonstrations;
+       (c) Citing it as a technical or conceptual reference in academic
+           papers, research publications, or educational documentation;
+       (d) Individual self-learning, skill development, and study of
+           Android development concepts demonstrated in the Software.
+
+     "Academic or Educational Purpose" shall NOT include use by:
+       — Commercial entities, regardless of internal training context;
+       — Freelancers or contractors building client projects;
+       — Any person or entity deriving or seeking to derive monetary
+         benefit from the use of this Software.
+
+4.4  MODIFY features of this Software STRICTLY for academic or educational
+     purposes as defined in Section 4.3, subject to the following
+     mandatory conditions:
+       (i)   The modified version must be clearly labelled:
+             "Modified from InboxShield1 — Original project by Yash Rajyguru"
+       (ii)  The Author's original copyright notice must remain intact
+             and visible in all modified files and versions;
+       (iii) The modified version must NOT be published, distributed,
+             uploaded, sold, or otherwise made publicly available without
+             prior explicit written consent from the Author;
+       (iv)  The modified version must not be used to cause harm,
+             breach privacy, or violate any applicable law.
+
+===========================================================================
+SECTION 5 — RESTRICTIONS (WHAT YOU ARE NOT ALLOWED TO DO)
+===========================================================================
+
+The following actions are strictly and absolutely prohibited:
+
+5.1  COMMERCIAL USE: Using, selling, sublicensing, renting, leasing,
+     or monetizing this Software or any part thereof for any commercial,
+     financial, or business purpose.
+
+5.2  REBRANDING & MISATTRIBUTION: Removing, altering, or obscuring the
+     Author's name, copyright notice, or project identity and presenting
+     the Software as your own original creation.
+
+5.3  UNAUTHORIZED REDISTRIBUTION: Publicly distributing, uploading,
+     or publishing modified versions of this Software on any platform,
+     repository, app store, or medium without prior written permission
+     from the Author.
+
+5.4  REVERSE ENGINEERING & DECOMPILATION: The User shall NOT reverse
+     engineer, decompile, disassemble, decrypt, extract, or otherwise
+     attempt to derive the source code, object code, algorithms,
+     security mechanisms, or internal logic of this Software from any
+     compiled binary, APK file, or distributed package. This prohibition
+     applies regardless of the purpose, including but not limited to
+     research, interoperability, or security analysis, unless expressly
+     permitted by mandatory provisions of applicable law that cannot
+     be waived by contract.
+
+5.5  UNLAWFUL USE: Using this Software for any purpose that violates
+     any applicable law or regulation, including but not limited to:
+       — Information Technology Act, 2000 (India)
+       — Indian Penal Code, 1860 / Bharatiya Nyaya Sanhita, 2023
+       — Indian Copyright Act, 1957
+       — Digital Personal Data Protection Act, 2023 (India)
+       — Indian Contract Act, 1872
+       — Any international law, treaty, convention, or regulation
+       — Any local, regional, state, or municipal law or ordinance
+
+5.6  CRIMINAL ACTIVITY: Using this Software for any criminal, fraudulent,
+     deceptive, or malicious activity, including but not limited to:
+       — Unauthorized interception or surveillance of communications
+         in violation of Section 66E of the IT Act, 2000;
+       — Stalking, harassment, intimidation, or exploitation of any
+         person, which may constitute offences under the Bharatiya
+         Nyaya Sanhita, 2023;
+       — Identity theft or impersonation as prohibited under
+         Section 66C of the IT Act, 2000;
+       — Cheating, fraud, or deception as defined under the
+         Bharatiya Nyaya Sanhita, 2023;
+       — Any form of cybercrime as defined under applicable Indian
+         and international cyber law.
+
+5.7  UNETHICAL USE: Using this Software in any manner that is morally,
+     socially, or professionally unethical, or that causes harm,
+     distress, discrimination, or damage to any individual, community,
+     institution, or organization.
+
+5.8  USE BY MINORS: This Software shall not be used by any person below
+     the age of 18 years without the explicit supervision and consent
+     of a parent or legal guardian, in accordance with the Indian
+     Contract Act, 1872, which renders agreements with minors void.
+
+5.9  TRANSFER OR ASSIGNMENT: The User shall NOT assign, transfer,
+     sublicense, delegate, or otherwise convey any rights or permissions
+     granted under this Agreement to any other individual, entity,
+     institution, or organization, whether by operation of law, merger,
+     acquisition, or otherwise. This permission is personal and
+     non-transferable.
+
+===========================================================================
+SECTION 6 — DATA PRIVACY & PERSONAL DATA DECLARATION
+===========================================================================
+
+6.1  This Software is designed to process SMS data locally on the user's
+     own device. No personal data, message content, contact information,
+     or device identifiers are transmitted to any external server, cloud
+     service, or third party by the Software.
+
+6.2  The Author is NOT a data fiduciary or data processor under the
+     Digital Personal Data Protection Act, 2023 (DPDPA) with respect
+     to any personal data processed by the Software on the user's device.
+
+6.3  The User is solely responsible for ensuring that their use of this
+     Software complies with the Digital Personal Data Protection Act,
+     2023, and all other applicable data privacy laws, including
+     obtaining any necessary consents before using the Software to
+     monitor any device or communication.
+
+6.4  The Author bears no liability for any data privacy violation
+     committed by the User in connection with their use of this Software.
+
+===========================================================================
+SECTION 7 — ATTRIBUTION REQUIREMENTS
+===========================================================================
+
+In all permitted uses of this Software, the following attribution must
+be clearly, visibly, and accurately included:
+
+     "InboxShield1 — Original project by Yash Rajyguru
+      GitHub: https://github.com/yashrajyguru/InboxShield1
+      Licensed under the InboxShield1 Educational Use License v3.0"
+
+Failure to include this attribution in any copy, derivative work,
+academic submission, or public reference constitutes a violation of
+the Author's moral rights under Section 57 of the Indian Copyright
+Act, 1957, and a breach of this Agreement.
+
+===========================================================================
+SECTION 8 — DISCLAIMER OF WARRANTIES
+===========================================================================
+
+THIS SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+ACCURACY, COMPLETENESS, RELIABILITY, SECURITY, OR NON-INFRINGEMENT.
+
+THE AUTHOR DOES NOT WARRANT THAT:
+  (a) The Software will meet the User's specific requirements;
+  (b) The Software will be uninterrupted, error-free, or secure;
+  (c) The results obtained from the Software will be accurate or reliable;
+  (d) The Software is free from defects, bugs, or vulnerabilities.
+
+THE USER ASSUMES ALL RISKS ASSOCIATED WITH DOWNLOADING, INSTALLING,
+AND USING THIS SOFTWARE.
+
+===========================================================================
+SECTION 9 — LIMITATION OF LIABILITY
+===========================================================================
+
+9.1  TO THE FULLEST EXTENT PERMITTED BY APPLICABLE INDIAN LAW, THE
+     AUTHOR — YASH RAJYGURU — SHALL NOT BE HELD LIABLE FOR ANY:
+       — Direct, indirect, incidental, special, consequential, punitive,
+         or exemplary damages;
+       — Loss of data, profits, revenue, business, or goodwill;
+       — Criminal, civil, or regulatory consequences;
+     arising out of or in connection with the use or misuse of this
+     Software by any User or third party.
+
+9.2  The Author bears ZERO LIABILITY for any unlawful, criminal,
+     unethical, or unauthorized use of this Software by any User,
+     whether or not the Author was advised of the possibility of
+     such use.
+
+9.3  The User is SOLELY AND ENTIRELY RESPONSIBLE for ensuring that
+     their use of this Software complies with all applicable laws,
+     regulations, and ethical standards.
+
+===========================================================================
+SECTION 10 — INDEMNIFICATION
+===========================================================================
+
+10.1  The User agrees to fully indemnify, defend, and hold harmless the
+      Author — Yash Rajyguru — from and against any and all claims,
+      demands, actions, suits, proceedings, losses, damages, liabilities,
+      costs, and expenses (including but not limited to reasonable
+      attorney's fees and court costs) arising out of or related to:
+
+        (a) The User's use or misuse of this Software;
+        (b) The User's violation of any term of this Agreement;
+        (c) The User's violation of any applicable law, regulation, or
+            third-party right;
+        (d) Any claim by a third party resulting from the User's use,
+            modification, or distribution of this Software;
+        (e) Any criminal investigation, prosecution, or legal proceeding
+            initiated against the Author as a consequence of the User's
+            actions involving this Software.
+
+10.2  This indemnification obligation shall survive the termination of
+      this Agreement and shall remain in full force and effect regardless
+      of the cause of termination.
+
+===========================================================================
+SECTION 11 — COMPLIANCE VERIFICATION
+===========================================================================
+
+11.1  The Author reserves the right to request reasonable proof or
+      verification of academic or educational use from any User who
+      claims permission under Section 4.3 or Section 4.4 of this
+      Agreement. Such proof may include, but is not limited to:
+
+        (a) A valid student identification card or enrollment number;
+        (b) A letter or confirmation from the educational institution;
+        (c) A copy of the academic assignment brief or project description
+            requiring the use of this Software;
+        (d) The name and contact details of the supervising faculty member.
+
+11.2  Failure to provide satisfactory proof of academic use upon
+      reasonable request by the Author shall be treated as a breach
+      of this Agreement, and the User's rights shall be immediately
+      terminated under Section 14.
+
+11.3  Commercial entities, businesses, freelancers, and independent
+      contractors may NOT claim academic or educational exemptions
+      under any circumstances, regardless of the stated purpose.
+
+===========================================================================
+SECTION 12 — FORCE MAJEURE
+===========================================================================
+
+12.1  The Author shall not be liable for any failure, delay, interruption,
+      or degradation in the performance, availability, or functionality
+      of the Software caused by circumstances beyond the Author's
+      reasonable control, including but not limited to:
+
+        (a) Natural disasters (earthquakes, floods, storms, epidemics,
+            pandemics);
+        (b) Acts of government, war, terrorism, civil unrest, or
+            sanctions;
+        (c) Internet outages, server failures, power failures, or
+            telecommunications disruptions;
+        (d) Changes in applicable law or regulation that affect the
+            legality or functionality of the Software;
+        (e) Third-party service failures or platform changes (e.g.,
+            changes to the Android operating system, Google Play
+            policies, or GitHub platform).
+
+12.2  In the event of a force majeure situation, the Author's obligations
+      under this Agreement shall be suspended for the duration of the
+      event without penalty.
+
+===========================================================================
+SECTION 13 — WAIVER CLAUSE
+===========================================================================
+
+No failure or delay by the Author in exercising or enforcing any right
+or provision of this Agreement shall be construed as a permanent waiver
+of that right or provision. The Author reserves the full right to enforce
+any provision of this Agreement at any time and at their sole discretion,
+regardless of any prior failure to enforce such provision.
+
+===========================================================================
+SECTION 14 — TERMINATION
+===========================================================================
+
+14.1  This Agreement and all permissions granted hereunder shall terminate
+      automatically, immediately, and without notice if the User:
+        (a) Violates any term or condition of this Agreement;
+        (b) Uses the Software for any unlawful, criminal, or unethical
+            purpose;
+        (c) Fails to provide proper attribution as required by Section 7;
+        (d) Is found to be below 18 years of age without parental consent;
+        (e) Fails to provide satisfactory proof of academic use when
+            requested under Section 11.
+
+14.2  Upon termination, the User must immediately:
+        (a) Cease all use of the Software;
+        (b) Destroy all copies of the Software in their possession;
+        (c) Remove any publicly shared copies or references that violate
+            the terms of this Agreement.
+
+14.3  Termination of this Agreement shall not affect the Author's right
+      to seek damages, injunctive relief, or any other legal remedy
+      for prior violations.
+
+===========================================================================
+SECTION 15 — NO THIRD-PARTY RIGHTS
+===========================================================================
+
+15.1  This Agreement is entered into solely between the Author and the
+      User. No third party — whether an individual, organization,
+      institution, or entity — shall have any right to enforce, benefit
+      from, or claim any interest under this Agreement.
+
+15.2  Nothing in this Agreement shall be construed to create any
+      partnership, joint venture, agency, employment, or fiduciary
+      relationship between the Author and the User or any third party.
+
+===========================================================================
+SECTION 16 — AUTHOR'S RIGHT TO MODIFY THIS LICENSE
+===========================================================================
+
+16.1  The Author reserves the unconditional right to modify, update,
+      amend, or replace the terms of this Agreement at any time,
+      at their sole discretion, by publishing a revised version
+      of this license in the official GitHub repository.
+
+16.2  Continued use of the Software after the publication of any
+      revised license terms shall constitute the User's acceptance
+      of the updated terms.
+
+16.3  It is the User's responsibility to periodically review the
+      license terms in the official repository for any changes.
+
+16.4  The version of the license applicable to a specific download
+      shall be the version available in the repository at the time
+      of that download, unless a newer version expressly states
+      retroactive applicability.
+
+===========================================================================
+SECTION 17 — SEVERABILITY CLAUSE
+===========================================================================
+
+If any provision of this Agreement is found to be invalid, illegal,
+unlawful, or unenforceable by a court of competent jurisdiction under
+applicable law, such provision shall be modified to the minimum extent
+necessary to make it enforceable. All remaining provisions of this
+Agreement shall continue in full force and effect and shall not be
+affected by the invalidity or unenforceability of any single provision.
+
+===========================================================================
+SECTION 18 — SURVIVAL CLAUSE
+===========================================================================
+
+18.1  The following sections of this Agreement shall survive the
+      termination or expiration of this Agreement for any reason
+      and shall remain in full force and effect indefinitely:
+
+        — Section 1  (Intellectual Property & Copyright Declaration)
+        — Section 2  (Moral Rights Declaration)
+        — Section 3  (Reservation of Rights)
+        — Section 7  (Attribution Requirements)
+        — Section 8  (Disclaimer of Warranties)
+        — Section 9  (Limitation of Liability)
+        — Section 10 (Indemnification)
+        — Section 15 (No Third-Party Rights)
+        — Section 19 (Governing Law & Jurisdiction)
+
+18.2  The survival of these sections ensures that the Author's
+      intellectual property, moral rights, liability protections,
+      and legal remedies remain fully enforceable even after the
+      User's rights under this Agreement have been terminated.
+
+===========================================================================
+SECTION 19 — ENTIRE AGREEMENT
+===========================================================================
+
+This Agreement constitutes the entire and complete agreement between
+the Author and the User with respect to the subject matter hereof
+and supersedes all prior or contemporaneous understandings,
+representations, warranties, and agreements, whether oral or written,
+relating to the Software.
+
+===========================================================================
+SECTION 20 — GOVERNING LAW & JURISDICTION
+===========================================================================
+
+20.1  This Agreement shall be governed by, construed, and enforced in
+      accordance with the laws of the Republic of India, including but
+      not limited to:
+        — The Indian Copyright Act, 1957
+        — The Information Technology Act, 2000 and its amendments
+        — The Digital Personal Data Protection Act, 2023
+        — The Indian Contract Act, 1872
+        — The Bharatiya Nyaya Sanhita, 2023
+        — The Code of Civil Procedure, 1908
+
+20.2  Any dispute, claim, or controversy arising out of or relating to
+      this Agreement shall be subject to the exclusive jurisdiction of
+      the courts of India. The specific court and location within India
+      shall be determined solely at the discretion of the Author at the
+      time of filing, based on the Author's convenience and the nature
+      of the dispute. The User irrevocably submits to the jurisdiction
+      selected by the Author and waives any objection to such venue on
+      grounds of inconvenience, improper forum, or otherwise.
+
+20.3  Notwithstanding the above, the Author reserves the right to seek
+      injunctive, emergency, interim, or equitable relief in any
+      jurisdiction worldwide to protect the Author's intellectual
+      property rights, moral rights, or confidentiality interests,
+      without being required to post bond or provide security.
+
+20.4  In the event of cross-border disputes, the User agrees that this
+      Agreement shall be interpreted in accordance with Indian law,
+      and the User waives any right to demand the application of any
+      other country's laws.
+
+===========================================================================
+
+© 2026 Yash Rajyguru. All Rights Reserved.
+InboxShield1 — Protecting your inbox, privately.
+Powered by ShieldCore Engine v0.1
+
+===========================================================================
