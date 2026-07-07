@@ -127,7 +127,7 @@ By downloading, installing, or using this application, you agree to the followin
 
 ## 📄 License
 
-This project is governed by the **InboxShield1 Educational Use License (EUL) v3.0** — a comprehensive, custom license authored to protect the intellectual property, integrity, moral rights, and legal standing of the original author under Indian and international law.
+This project is governed by the **InboxShield1 Educational Use License (EUL) v4.0** — a comprehensive, custom license authored to protect the intellectual property, integrity, moral rights, and legal standing of the original author under Indian and international law.
 
 ### ✅ What You Are Allowed To Do:
 - **View** the source code for learning and reference
@@ -151,7 +151,7 @@ This project is governed by the **InboxShield1 Educational Use License (EUL) v3.
 - **DPDPA 2023** — data privacy compliance and liability protection
 - **Moral Rights (Section 57)** — permanent, inalienable name and integrity protection
 - **Full Indemnification** — users must defend the author against any claims arising from misuse
-- **Flexible Jurisdiction** — court location chosen solely by the author at the time of dispute
+- **Flexible Jurisdiction** — court location chosen solely by the author at the time of dispute (defaulting to the Author's place of residence in India)
 - **Survival Clause** — key protections remain active even after license termination
 
 See the full legal text in the [LICENSE](LICENSE) file.

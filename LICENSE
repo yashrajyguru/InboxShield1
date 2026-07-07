@@ -1,5 +1,5 @@
 ===========================================================================
-     INBOXSHIELD1 — EDUCATIONAL USE LICENSE (EUL) v3.0
+     INBOXSHIELD1 — EDUCATIONAL USE LICENSE (EUL) v4.0
      WITH FULL INDIAN LEGAL COMPLIANCE
 ===========================================================================
 
@@ -20,8 +20,8 @@ architected, and owned solely and exclusively by Yash Rajyguru
 ("the Author"). This license is drafted to promote positive, ethical, and
 educational use of the Software while protecting the Author's intellectual
 property, authorship, moral rights, legal integrity, and confidentiality
-under all applicable national, international, and local laws — including
-but not limited to the laws of the Republic of India.
+under all applicable national, international, and local laws of the
+Republic of India.
 
 This license constitutes a legally binding agreement ("Agreement") between
 the Author and any individual, institution, or organization ("the User")
@@ -30,16 +30,17 @@ Software in any manner whatsoever.
 
 By using this Software, the User confirms that they:
   (a) Have read and fully understood the terms of this Agreement;
-  (b) Are legally competent to enter into a binding contract under the
-      Indian Contract Act, 1872 — meaning they are above 18 years of age,
-      of sound mind, and not disqualified by any applicable law;
-  (c) Voluntarily agree to be fully bound by all terms stated herein.
+  (b) Are legally competent to enter into a binding contract under Section
+      11 of the Indian Contract Act, 1872;
+  (c) Voluntarily agree to be fully bound by all terms stated herein,
+      constituting acceptance by conduct under Section 8 of the Indian
+      Contract Act, 1872.
 
 This Agreement is valid and enforceable as an electronic contract under
 Section 10A of the Information Technology Act, 2000, which recognizes the
 validity of contracts formed through electronic means. The act of
 downloading, cloning, forking, or using this Software constitutes
-acceptance of this Agreement without need for a physical signature.
+unconditional acceptance of this Agreement.
 
 IF YOU DO NOT AGREE TO THESE TERMS, YOU MUST IMMEDIATELY CEASE ALL
 USE OF THIS SOFTWARE AND DELETE ALL COPIES IN YOUR POSSESSION.
@@ -64,7 +65,7 @@ SECTION 1 — INTELLECTUAL PROPERTY & COPYRIGHT DECLARATION
        — Section 63  (Offence of infringement of copyright)
        — Section 63B (Knowing use of infringing copy of computer programme)
      of the Indian Copyright Act, 1957, attracting imprisonment of up to
-     3 years and a monetary fine.
+     3 years and a mandatory monetary fine.
 
 1.4  The Author's computer source code is further protected under
      Section 65 of the Information Technology Act, 2000, which
@@ -184,11 +185,7 @@ The following actions are strictly and absolutely prohibited:
      engineer, decompile, disassemble, decrypt, extract, or otherwise
      attempt to derive the source code, object code, algorithms,
      security mechanisms, or internal logic of this Software from any
-     compiled binary, APK file, or distributed package. This prohibition
-     applies regardless of the purpose, including but not limited to
-     research, interoperability, or security analysis, unless expressly
-     permitted by mandatory provisions of applicable law that cannot
-     be waived by contract.
+     compiled binary, APK file, or distributed package.
 
 5.5  UNLAWFUL USE: Using this Software for any purpose that violates
      any applicable law or regulation, including but not limited to:
@@ -219,10 +216,16 @@ The following actions are strictly and absolutely prohibited:
      distress, discrimination, or damage to any individual, community,
      institution, or organization.
 
-5.8  USE BY MINORS: This Software shall not be used by any person below
-     the age of 18 years without the explicit supervision and consent
-     of a parent or legal guardian, in accordance with the Indian
-     Contract Act, 1872, which renders agreements with minors void.
+5.8  USE BY MINORS AND GUARDIAN LIABILITY:
+       (a) The Software is strictly not intended for unsupervised use by
+           minors (individuals under the age of 18 years).
+       (b) In accordance with Section 11 of the Indian Contract Act, 1872,
+           if a minor downloads, installs, or uses this Software, the
+           parent or legal guardian of such minor shall be deemed to have
+           fully accepted this Agreement on behalf of the minor.
+       (c) The parent or legal guardian shall be held jointly, severally,
+           and personally liable for all actions, omissions, breaches,
+           and indemnities arising from the minor's use of this Software.
 
 5.9  TRANSFER OR ASSIGNMENT: The User shall NOT assign, transfer,
      sublicense, delegate, or otherwise convey any rights or permissions
@@ -262,7 +265,7 @@ be clearly, visibly, and accurately included:
 
      "InboxShield1 — Original project by Yash Rajyguru
       GitHub: https://github.com/yashrajyguru/InboxShield1
-      Licensed under the InboxShield1 Educational Use License v3.0"
+      Licensed under the InboxShield1 Educational Use License v4.0"
 
 Failure to include this attribution in any copy, derivative work,
 academic submission, or public reference constitutes a violation of
@@ -305,9 +308,10 @@ SECTION 9 — LIMITATION OF LIABILITY
      whether or not the Author was advised of the possibility of
      such use.
 
-9.3  The User is SOLELY AND ENTIRELY RESPONSIBLE for ensuring that
-     their use of this Software complies with all applicable laws,
-     regulations, and ethical standards.
+9.3  SAVINGS CLAUSE: Nothing in this Agreement shall exclude or limit
+     the Author's liability for fraud, willful misconduct, or any other
+     liability which cannot be excluded or limited under the applicable
+     laws of India.
 
 ===========================================================================
 SECTION 10 — INDEMNIFICATION
@@ -402,7 +406,8 @@ SECTION 14 — TERMINATION
         (b) Uses the Software for any unlawful, criminal, or unethical
             purpose;
         (c) Fails to provide proper attribution as required by Section 7;
-        (d) Is found to be below 18 years of age without parental consent;
+        (d) Is found to be below 18 years of age without parent/guardian
+            liability acceptance under Section 5.8;
         (e) Fails to provide satisfactory proof of academic use when
             requested under Section 11.
 
@@ -445,11 +450,6 @@ SECTION 16 — AUTHOR'S RIGHT TO MODIFY THIS LICENSE
 16.3  It is the User's responsibility to periodically review the
       license terms in the official repository for any changes.
 
-16.4  The version of the license applicable to a specific download
-      shall be the version available in the repository at the time
-      of that download, unless a newer version expressly states
-      retroactive applicability.
-
 ===========================================================================
 SECTION 17 — SEVERABILITY CLAUSE
 ===========================================================================
@@ -477,7 +477,7 @@ SECTION 18 — SURVIVAL CLAUSE
         — Section 9  (Limitation of Liability)
         — Section 10 (Indemnification)
         — Section 15 (No Third-Party Rights)
-        — Section 19 (Governing Law & Jurisdiction)
+        — Section 20 (Governing Law & Jurisdiction)
 
 18.2  The survival of these sections ensures that the Author's
       intellectual property, moral rights, liability protections,
@@ -507,21 +507,39 @@ SECTION 20 — GOVERNING LAW & JURISDICTION
         — The Indian Contract Act, 1872
         — The Bharatiya Nyaya Sanhita, 2023
         — The Code of Civil Procedure, 1908
+        — The Specific Relief Act, 1963
 
-20.2  Any dispute, claim, or controversy arising out of or relating to
-      this Agreement shall be subject to the exclusive jurisdiction of
-      the courts of India. The specific court and location within India
-      shall be determined solely at the discretion of the Author at the
-      time of filing, based on the Author's convenience and the nature
-      of the dispute. The User irrevocably submits to the jurisdiction
-      selected by the Author and waives any objection to such venue on
-      grounds of inconvenience, improper forum, or otherwise.
+20.2  CHOICE OF FORUM AND FLEXIBLE JURISDICTION:
+       (a) Any dispute, claim, or controversy arising out of, relating to,
+           or in connection with this Agreement, including its existence,
+           validity, interpretation, performance, breach, or termination,
+           shall be subject to the exclusive jurisdiction of the competent
+           civil courts in India.
+       (b) The specific city, district, and state within India where legal
+           proceedings are initiated shall be selected SOLELY AND
+           EXCLUSIVELY at the option and unilateral discretion of the
+           Author (Yash Rajyguru) at the time of filing the suit.
+       (c) The User irrevocably submits to the territorial and subject
+           matter jurisdiction of the specific court in India chosen by the
+           Author, and hereby waives any objections to such court on the
+           grounds of forum non conveniens (inconvenient forum), lack of
+           territorial connection, or personal inconvenience.
+       (d) The default jurisdiction for contract execution and initial
+           notice communications is designated as the Author's primary place
+           of residence in India.
 
-20.3  Notwithstanding the above, the Author reserves the right to seek
-      injunctive, emergency, interim, or equitable relief in any
-      jurisdiction worldwide to protect the Author's intellectual
-      property rights, moral rights, or confidentiality interests,
-      without being required to post bond or provide security.
+20.3  INJUNCTIVE AND EQUITABLE RELIEF (SPECIFIC PERFORMANCE):
+       (a) The User acknowledges and agrees that any breach of the
+           restrictions in Section 5 (including unauthorized redistribution,
+           commercial use, rebranding, or reverse engineering) or Section 2
+           (Moral Rights) would cause irreparable damage to the Author for
+           which monetary damages alone would not be an adequate remedy.
+       (b) Accordingly, in the event of any actual or threatened breach
+           of these provisions, the Author shall be entitled, as a matter
+           of right, to seek specific performance, temporary injunctions,
+           permanent injunctions, and other equitable remedies under the
+           Specific Relief Act, 1963, from any court of competent
+           jurisdiction, in addition to claiming damages.
 
 20.4  In the event of cross-border disputes, the User agrees that this
       Agreement shall be interpreted in accordance with Indian law,
